@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../node_modules/wrangler/config-schema.json",
+  "name": "plugkit-github-triage",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-16",
+  "compatibility_flags": ["nodejs_compat"],
+  // Optional. wrangler secret put GITHUB_TOKEN
+  // The token is sent only to api.github.com. Public repos work without it until GitHub rate limits the worker.
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true },
+    "traces": { "enabled": true, "head_sampling_rate": 1 },
+  },
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@plugkit/demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "typecheck": "wrangler types src/env.d.ts && tsc -p tsconfig.json --noEmit",
+    "dry-run": "wrangler deploy --dry-run",
+    "start": "wrangler dev"
+  },
+  "dependencies": {
+    "@plugkit/core": "workspace:*",
+    "@plugkit/example-github-triage": "workspace:*",
+    "@plugkit/example-url-markdown": "workspace:*",
+    "zod": "^4.5.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4",
+    "wrangler": "^4.54.0"
+  }
+}
