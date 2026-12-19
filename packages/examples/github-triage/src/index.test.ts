@@ -60,8 +60,8 @@ describe("github client", () => {
     await expect(
       client.listOpenIssues("../etc", "passwd", 5, AbortSignal.timeout(1000)),
     ).rejects.toThrow(/Invalid GitHub/);
-    await client.listOpenIssues("benslamahassen", "plugkit", 5, AbortSignal.timeout(1000));
-    expect(calls[0]).toContain("https://example.com/repos/benslamahassen/plugkit/issues");
+    await client.listOpenIssues("example-org", "plugkit", 5, AbortSignal.timeout(1000));
+    expect(calls[0]).toContain("https://example.com/repos/example-org/plugkit/issues");
   });
 
   it("drops pull requests and maps rate limits without returning the body", async () => {

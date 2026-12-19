@@ -24,3 +24,5 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test:coverage
       - run: pnpm --filter create-plugkit build
+
+      - run: node scripts/privacy-check.mjs

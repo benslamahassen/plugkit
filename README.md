@@ -163,4 +163,4 @@ Logs and traces are enabled at a sampling rate of 1 because this demo is low tra
 
 ## License
 
-MIT. Copyright 2026 Hassen.
+MIT. Copyright 2026 CodeByBen.
