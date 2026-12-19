@@ -7,13 +7,38 @@ const banned = [
   { id: "private-key", pattern: /BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY/ },
   { id: "cloud-key", pattern: /AKIA(?!IOSFODNN7EXAMPLE)[0-9A-Z]{16}/ },
   { id: "github-token", pattern: /ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}/ },
-  { id: "personal-name", pattern: new RegExp(`\\b${decode("SGFzc2Vu")}\\b|${decode("QmVuIFNsYW1h")}`) },
-  { id: "personal-account-host", pattern: new RegExp(decode("YmVuc2xhbWFoYXNzZW41LWNsb3VkZmxhcmUud29ya2Vycy5kZXY=")) },
-  { id: "personal-github-login", pattern: new RegExp(`github\\.com/${decode("YmVuc2xhbWFoYXNzZW4=")}\\b|/${decode("YmVuc2xhbWFoYXNzZW4=")}/`) },
-  { id: "employer-history", pattern: new RegExp(`\\b${decode("R0FMRVJJQQ==")}\\b|\\b${decode("dHJpdmFnbw==")}\\b|${decode("RMO8c3NlbGRvcmY=")}|${decode("RHVzc2VsZG9yZg==")}`) },
+  {
+    id: "personal-name",
+    pattern: new RegExp(`\\b${decode("SGFzc2Vu")}\\b|${decode("QmVuIFNsYW1h")}`),
+  },
+  {
+    id: "personal-account-host",
+    pattern: new RegExp(decode("YmVuc2xhbWFoYXNzZW41LWNsb3VkZmxhcmUud29ya2Vycy5kZXY=")),
+  },
+  {
+    id: "personal-github-login",
+    pattern: new RegExp(
+      `github\\.com/${decode("YmVuc2xhbWFoYXNzZW4=")}\\b|/${decode("YmVuc2xhbWFoYXNzZW4=")}/`,
+    ),
+  },
+  {
+    id: "employer-history",
+    pattern: new RegExp(
+      `\\b${decode("R0FMRVJJQQ==")}\\b|\\b${decode("dHJpdmFnbw==")}\\b|${decode("RMO8c3NlbGRvcmY=")}|${decode("RHVzc2VsZG9yZg==")}`,
+    ),
+  },
 ];
 
-const skip = new Set([".git", "node_modules", "dist", ".astro", ".wrangler", "coverage", "out", "__pycache__"]);
+const skip = new Set([
+  ".git",
+  "node_modules",
+  "dist",
+  ".astro",
+  ".wrangler",
+  "coverage",
+  "out",
+  "__pycache__",
+]);
 const hits = [];
 
 function walk(dir) {
