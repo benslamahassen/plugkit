@@ -153,11 +153,11 @@ The public demo does not mount the GitHub client or the notes tools. Those can r
 
 The Worker name is `plugkit`. The route is the custom domain `plugkit.codebyben.dev`.
 
+Workers Builds publishes main.
+
 1. The zone `codebyben.dev` has to be on the same Cloudflare account. A custom-domain route does not attach to a zone the token cannot see.
-2. Add repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. The token needs Workers Scripts edit and the zone's Workers route permission. `.github/workflows/deploy.yml` fails the job when either secret is empty. It does not print the values.
-3. `apps/demo/wrangler.jsonc` sets the rate limit binding `GLOBAL_RATE_LIMIT` with `namespace_id` `87421001`, limit 60, period 60. That id is not a provisioned resource. If the account already uses `87421001`, pick another integer before the first deploy.
-4. Push to `main`. The workflow installs the workspace from the repository root and runs `wrangler deploy -c apps/demo/wrangler.jsonc`.
-5. No KV id and no D1 id are required for the demo. `scripts/setup-resources.sh` creates the notes example's KV namespace and prints the id. Put that id in the notes wrangler config yourself. Do not commit an id from an account this repo does not document.
+2. `apps/demo/wrangler.jsonc` sets the rate limit binding `GLOBAL_RATE_LIMIT` with `namespace_id` `87421001`, limit 60, period 60. That id is not a provisioned resource. If the account already uses `87421001`, pick another integer before the first deploy.
+3. No KV id and no D1 id are required for the demo. `scripts/setup-resources.sh` creates the notes example's KV namespace and prints the id. Put that id in the notes wrangler config yourself. Do not commit an id from an account this repo does not document.
 
 Local check, without publishing:
 
