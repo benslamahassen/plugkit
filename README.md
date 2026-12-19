@@ -2,7 +2,7 @@
 
 ## In the release path
 
-This tool has one job on the [release path](https://codebyben.dev/path): Read what the tool actually returns. Before it: EvalBench holds a candidate that regresses. After it: Redline checks the observed effect. The samples are scripted. No live model was scored. The combined command is `node catalog/release-path.mjs` in the codebyben.dev repository.
+This tool has one job on the [release path](https://codebyben.dev/path): Read what the tool actually returns. The [definition](https://codebyben.dev/definition.yaml) puts PlugKit in security check, after AgentScope and before Redline. EvalBench is the later eval stage. The offline sample command is command 10 of 11: EvalBench holds a candidate that regresses, then this tool, then Redline checks the observed effect. The samples are scripted. No live model was scored. Run the sample from this checkout with `node --experimental-strip-types scripts/classify-cutover.mjs`. The combined command is `node catalog/release-path.mjs` in the codebyben.dev repository. Set `CODEBYBEN_REPOS` to the directory that holds the tool checkouts when they do not sit beside that repository.
 
 [![ci](https://github.com/codebyben001/plugkit/actions/workflows/ci.yml/badge.svg)](https://github.com/codebyben001/plugkit/actions/workflows/ci.yml)
 
@@ -44,9 +44,11 @@ Details and the rejected alternatives are in [docs/ARCHITECTURE.md](docs/ARCHITE
 
 ## Quickstart
 
-Node 22 and pnpm 10. The packages are not published to npm yet, so the quickstart is this repository.
+Node 22 and pnpm 10. The packages are not published to npm yet. Clone this repository, then install and run from that checkout. The catalog sample command `node --experimental-strip-types scripts/classify-cutover.mjs` needs the same checkout.
 
 ```bash
+git clone https://github.com/codebyben001/plugkit.git
+cd plugkit
 pnpm install
 pnpm --filter @plugkit/demo dev
 ```
