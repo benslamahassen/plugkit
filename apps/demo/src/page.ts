@@ -166,7 +166,7 @@ export default createMcpHandler(plugin);</code></pre>
   </main>
   <footer>
     <a href="https://codebyben.dev">codebyben.dev</a>
-    <a href="https://github.com/codebyben001/plugkit">github.com/benslamahassen/plugkit</a>
+    <a href="https://github.com/codebyben001/plugkit">github.com/codebyben001/plugkit</a>
   </footer>
   <script src="/playground.js" type="module"></script>
 </body>
