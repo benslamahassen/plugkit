@@ -2,7 +2,7 @@
 
 ## Reporting
 
-Open a private report at [GitHub security advisories](https://github.com/benslamahassen/plugkit/security/advisories/new). Please include the route, the request shape with secrets removed, and what you expected the Worker to refuse.
+Open a private report at [GitHub security advisories](https://github.com/codebyben001/plugkit/security/advisories/new). Please include the route, the request shape with secrets removed, and what you expected the Worker to refuse.
 
 ## Model
 

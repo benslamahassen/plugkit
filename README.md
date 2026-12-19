@@ -1,6 +1,6 @@
 # plugkit
 
-[![ci](https://github.com/benslamahassen/plugkit/actions/workflows/ci.yml/badge.svg)](https://github.com/benslamahassen/plugkit/actions/workflows/ci.yml)
+[![ci](https://github.com/codebyben001/plugkit/actions/workflows/ci.yml/badge.svg)](https://github.com/codebyben001/plugkit/actions/workflows/ci.yml)
 
 TypeScript framework for MCP servers and AI plugins on Cloudflare Workers. A tool is a zod schema plus a typed handler. plugkit serves that tool over streamable HTTP, checks an API key or a verified OAuth token, applies a rate limit, and writes a structured log line.
 
