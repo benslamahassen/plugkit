@@ -15,7 +15,7 @@ describe("demo worker", () => {
     const html = await response.text();
     expect(html).toContain("#7C5CFF");
     expect(html).toContain("https://codebyben.dev");
-    expect(html).toContain("https://github.com/benslamahassen/plugkit");
+    expect(html).toContain("https://github.com/codebyben001/plugkit");
     expect(html).toContain("https://plugkit.codebyben.dev/mcp");
     expect(response.headers.get("content-security-policy")).toContain("script-src 'self'");
     expect(response.headers.get("x-content-type-options")).toBe("nosniff");

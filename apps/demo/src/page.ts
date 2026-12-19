@@ -79,7 +79,7 @@ export function renderHome(): string {
       <a href="#playground">Playground</a>
       <a href="#quickstart">Quickstart</a>
       <a href="/manifest">Manifest</a>
-      <a href="https://github.com/benslamahassen/plugkit">GitHub</a>
+      <a href="https://github.com/codebyben001/plugkit">GitHub</a>
     </nav>
   </header>
   <main>
@@ -93,7 +93,7 @@ export function renderHome(): string {
       </div>
       <div class="actions">
         <a class="button" href="#playground">Try the tools</a>
-        <a href="https://github.com/benslamahassen/plugkit">Read the source</a>
+        <a href="https://github.com/codebyben001/plugkit">Read the source</a>
       </div>
     </div>
     <section id="playground">
@@ -166,7 +166,7 @@ export default createMcpHandler(plugin);</code></pre>
   </main>
   <footer>
     <a href="https://codebyben.dev">codebyben.dev</a>
-    <a href="https://github.com/benslamahassen/plugkit">github.com/benslamahassen/plugkit</a>
+    <a href="https://github.com/codebyben001/plugkit">github.com/benslamahassen/plugkit</a>
   </footer>
   <script src="/playground.js" type="module"></script>
 </body>

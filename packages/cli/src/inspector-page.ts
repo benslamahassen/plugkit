@@ -26,7 +26,7 @@ export function inspectorPage(): string {
 <body>
   <header>
     <div class="mark">PLUGKIT INSPECTOR</div>
-    <a href="https://github.com/benslamahassen/plugkit">repo</a>
+    <a href="https://github.com/codebyben001/plugkit">repo</a>
   </header>
   <main>
     <h1>Call a tool.</h1>
