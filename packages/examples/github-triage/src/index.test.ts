@@ -26,6 +26,14 @@ describe("classifyIssue", () => {
     expect(result.suggestedLabels).toEqual(["bug"]);
   });
 
+  it("classifies a cutover documentation title as a bug", () => {
+    const result = classifyIssue({
+      title: "Documentation for crash recovery during a rolling cutover",
+    });
+    expect(result.kind).toBe("bug");
+    expect(result.priority).toBe("p2");
+  });
+
   it("keeps docs, features, and questions at p3", () => {
     expect(classifyIssue({ title: "Typo in the README", body: "documentation nit" }).kind).toBe(
       "docs",

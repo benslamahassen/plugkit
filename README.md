@@ -1,5 +1,9 @@
 # plugkit
 
+## In the release path
+
+This tool has one job on the [release path](https://codebyben.dev/path): Read what the tool actually returns. Before it: EvalBench holds a candidate that regresses. After it: Redline checks the observed effect. The samples are scripted. No live model was scored. The combined command is `node catalog/release-path.mjs` in the codebyben.dev repository.
+
 [![ci](https://github.com/codebyben001/plugkit/actions/workflows/ci.yml/badge.svg)](https://github.com/codebyben001/plugkit/actions/workflows/ci.yml)
 
 TypeScript framework for MCP servers and AI plugins on Cloudflare Workers. A tool is a zod schema plus a typed handler. plugkit serves that tool over streamable HTTP, checks an API key or a verified OAuth token, applies a rate limit, and writes a structured log line.
@@ -48,6 +52,14 @@ pnpm --filter @plugkit/demo dev
 ```
 
 `wrangler dev` serves the same routes as the hosted demo, including `/` and `/mcp`.
+
+Classify the cutover title offline. Node 22 needs the type-stripping flag:
+
+```bash
+node --experimental-strip-types scripts/classify-cutover.mjs
+```
+
+Expected: `kind bug`. The classifier checks the word crash before documentation.
 
 Call the hosted endpoint:
 
