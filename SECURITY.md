@@ -36,4 +36,4 @@ The GitHub and notes examples are not mounted on the demo. The GitHub client can
 
 ## Secrets
 
-No token, key, or account id belongs in source. `API_KEYS`, `GITHUB_TOKEN`, `CLOUDFLARE_API_TOKEN`, and `CLOUDFLARE_ACCOUNT_ID` are runtime or CI secrets. The deploy workflow fails when the Cloudflare secrets are absent.
+No token, key, or account id belongs in source. `API_KEYS` and `GITHUB_TOKEN` are runtime or CI secrets. Workers Builds publishes main.
